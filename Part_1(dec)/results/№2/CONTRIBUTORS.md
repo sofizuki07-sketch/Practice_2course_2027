@@ -1,4 +1,4 @@
-\# A Place for Names
+# A Place for Names
 
 
 
@@ -6,7 +6,7 @@ Some projects keep a simple file of names, contributors.md, beside the work itse
 
 
 
-\## Credit as a Kind of Care
+## Credit as a Kind of Care
 
 
 
@@ -18,7 +18,7 @@ Praise can be loud and then gone. A written name is quieter. It is there when yo
 
 
 
-\## What Belongs on the List
+## What Belongs on the List
 
 
 
@@ -26,11 +26,11 @@ Help does not always look like a finished product. The same spirit appears in or
 
 
 
-\- Someone explains a hard idea without making you feel small
+- Someone explains a hard idea without making you feel small
 
-\- A neighbor waters the plants while you are away
+- A neighbor waters the plants while you are away
 
-\- A friend reads your draft before it is ready, so you can make it better together
+- A friend reads your draft before it is ready, so you can make it better together
 
 
 
@@ -38,7 +38,7 @@ These acts change what becomes possible. They belong beside the work, even if no
 
 
 
-\## A Habit Worth Keeping
+## A Habit Worth Keeping
 
 
 
@@ -50,7 +50,7 @@ If the name contributors.md means anything beyond itself, it is this: we are all
 
 
 
-\*A name kept is a kindness that outlasts the work.\*
+*A name kept is a kindness that outlasts the work.*
 
 
 
@@ -58,9 +58,9 @@ Generated on 2026-12-17
 
 
 
-\## Contributors
+## Contributors
 
 
 
-\- Zhukova Sofiya — @sofizuki07-sketch
+- Zhukova Sofiya — @sofizuki07-sketch
 
